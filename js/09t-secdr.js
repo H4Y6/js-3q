@@ -1,0 +1,104 @@
+/**  Module 1 */
+{
+  const productName = "Droid";
+  const pricePerItem = 2000;
+}
+
+{
+  let productName = "Droid";
+  let pricePerItem = 2000;
+
+  pricePerItem = 3500;
+  productName = "Repair droid";
+
+  // console.log(productName, ",\n", pricePerItem);
+}
+
+{
+  const topSpeed = 160;
+  const distance = 617.54;
+  const login = "mango935";
+  const isOnline = true;
+  const isAdmin = false;
+}
+
+{
+  const pricePerItem = 3500;
+  const orderedQuantity = 4;
+
+  // Change code below this line
+  const totalPrice = pricePerItem * orderedQuantity;
+}
+
+{
+  const guestName = "Mango";
+  const roomNumber = 207;
+  const greeting = `Добро пожаловать ${guestName}, вы поселены в номер ${roomNumber}`;
+
+  // console.log(greeting);
+
+  const productName = "Droid";
+  const pricePerItem = 3500;
+
+  const message = `You picked ${productName}, price per item is ${pricePerItem} credits`;
+  // console.log(message);
+}
+
+{
+  const pricePerDroid = 800;
+  const orderedQuantity = 6;
+  const deliveryFee = 50;
+  const totalPrice = deliveryFee + pricePerDroid * orderedQuantity;
+
+  const message = `You ordered droids worth ${totalPrice} credits. Delivery (${deliveryFee} credits) is included in total price.`;
+
+  // console.log(message);
+}
+
+{
+  /** 7: function */
+  // 1. Объявление функции multiply
+  function multiply() {
+    // Тело функции
+    console.log("multiply function invocation");
+  }
+  // 2. Вызовы функции multiply
+  // multiply();
+
+  function sayHi() {
+    console.log("Hello, this is my function!");
+  }
+  // sayHi();
+}
+
+{
+  function add(a, b, c) {
+    console.log(`Addition result equals ${a + b + c}`);
+  }
+
+  // add(5, 10, 15);
+}
+
+{
+  function add(a, b, c) {
+    return a + b + c;
+  }
+
+  // console.log(add(15, 27, 10));
+  // console.log(add(10, 20, 30));
+  // console.log(add(5, 10, 15));
+}
+
+{
+  function makeMessage(name, price) {
+    const message = `You picked ${name}, price per item is ${price} credits`;
+  }
+}
+
+{
+  function calculateTotalPrice(orderedQuantity, pricePerItem) {
+    const totalPrice = orderedQuantity * pricePerItem;
+
+    return totalPrice;
+  }
+}
