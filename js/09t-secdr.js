@@ -107,10 +107,16 @@
   function makeOrderMessage(orderedQuantity, pricePerDroid, deliveryFee) {
     const message = `You ordered droids worth ${orderedQuantity * pricePerDroid + deliveryFee} credits. Delivery 
     (${deliveryFee} credits) is included in total price.`;
-
-    console.log(message);
     return message;
   }
-  makeOrderMessage(2, 100, 50);
+  // console.log(makeOrderMessage(2, 100, 50));
 }
-console.log(33);
+
+{
+  function isAdult(age) {
+    // const passed = !age < 18;
+    const passed = age >= 18;
+
+    return passed;
+  }
+}
