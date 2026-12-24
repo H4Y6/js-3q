@@ -102,3 +102,15 @@
     return totalPrice;
   }
 }
+
+{
+  function makeOrderMessage(orderedQuantity, pricePerDroid, deliveryFee) {
+    const message = `You ordered droids worth ${orderedQuantity * pricePerDroid + deliveryFee} credits. Delivery 
+    (${deliveryFee} credits) is included in total price.`;
+
+    console.log(message);
+    return message;
+  }
+  makeOrderMessage(2, 100, 50);
+}
+console.log(33);
