@@ -214,3 +214,11 @@
 
   // console.log(checkStorage(1, 0));
 }
+
+{
+  function isNumberInRange(start, end, number) {
+    const isInRange = number >= start && number <= end;
+
+    return isInRange;
+  }
+}
