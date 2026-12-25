@@ -143,3 +143,40 @@
     return message;
   }
 }
+
+{
+  function checkStorage(available, ordered) {
+    let message;
+    if (ordered > available) {
+      message = "Not enough goods in stock!";
+    } else {
+      message = "Order is processed, our manager will contact you.";
+    }
+    return message;
+  }
+}
+
+{
+  let a = 5;
+  let b = 10;
+  let c = 15;
+  let d = 20;
+
+  a += 2;
+  b -= 4;
+  c *= 3;
+  d /= 10;
+}
+
+{
+  function makeTransaction(pricePerDroid, orderedQuantity, customerCredits) {
+    let message;
+    const totalPrice = pricePerDroid * orderedQuantity;
+    if (totalPrice > customerCredits) {
+      message = "Insufficient funds!";
+    } else {
+      message = `You ordered ${orderedQuantity} droids, you have ${customerCredits - totalPrice} credits left`;
+    }
+    return message;
+  }
+}
