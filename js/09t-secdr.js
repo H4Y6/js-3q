@@ -441,11 +441,15 @@
 
 {
   function formatMessage(message, maxLength) {
-    let result;
-    result =
-      message.length <= maxLength
-        ? message
-        : message.slice(0, maxLength) + "...";
-    return result;
+    // let result;
+    // result =
+    //   message.length <= maxLength
+    //     ? message
+    //     : message.slice(0, maxLength) + "...";
+    // return result;
+
+    return message.length <= maxLength
+      ? message
+      : message.slice(0, maxLength) + "...";
   }
 }
