@@ -453,3 +453,30 @@
       : message.slice(0, maxLength) + "...";
   }
 }
+
+{
+  /**  #34  **/
+
+  function normalizeInput(input) {
+    const normalizedInput = input.toLowerCase();
+
+    return normalizedInput;
+  }
+}
+
+{
+  function checkForName(fullName, name) {
+    const result = fullName.includes(name);
+    return result;
+  }
+}
+
+{
+  function checkForSpam(message) {
+    let result;
+    result =
+      message.toLowerCase().includes("spam") ||
+      message.toLowerCase().includes("sale");
+    return result;
+  }
+}
