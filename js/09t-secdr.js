@@ -305,3 +305,57 @@
     return message;
   }
 }
+
+{
+  function getSubscriptionPrice(type) {
+    let price;
+
+    switch (
+      type // Change this line
+    ) {
+      case "starter":
+        price = 0; // Change this line
+        break;
+
+      case "professional":
+        price = 20;
+        break;
+
+      case "organization":
+        price = 50;
+        break;
+    }
+
+    return price;
+  }
+}
+
+{
+  function checkPassword(password) {
+    const ADMIN_PASSWORD = "jqueryismyjam";
+    // let message;
+    // switch (password) {
+    //   case null:
+    //     message = "Canceled by user!";
+    //     break;
+    //   case ADMIN_PASSWORD:
+    //     message = "Welcome!";
+    //     break;
+    //   default:
+    //     message = "Access denied, wrong password!";
+    // }
+
+    // return message;
+
+    switch (password) {
+      case ADMIN_PASSWORD:
+        return "Welcome!";
+      case null:
+        return "Canceled by user!";
+      default:
+        return "Access denied, wrong password!";
+    }
+  }
+
+  // console.log(checkPassword("mangohackzor"));
+}
