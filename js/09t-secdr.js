@@ -438,3 +438,14 @@
     return substring;
   }
 }
+
+{
+  function formatMessage(message, maxLength) {
+    let result;
+    result =
+      message.length <= maxLength
+        ? message
+        : message.slice(0, maxLength) + "...";
+    return result;
+  }
+}
