@@ -566,3 +566,12 @@
     return message.split(" ").length * pricePerWord;
   }
 }
+
+{
+  function makeStringFromArray(array, delimiter) {
+    let string;
+    string = array.join(delimiter);
+
+    return string;
+  }
+}
