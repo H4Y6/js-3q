@@ -544,3 +544,11 @@
   // console.log(lastElementIndex);
   // console.log(lastElement);
 }
+
+{
+  function getExtremeElements(array) {
+    return [array[0], array.slice(-1)[0]];
+  }
+
+  console.log(getExtremeElements([1, 2, 3, 4]));
+}
