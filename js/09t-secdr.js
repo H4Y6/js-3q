@@ -550,5 +550,13 @@
     return [array[0], array.slice(-1)[0]];
   }
 
-  console.log(getExtremeElements([1, 2, 3, 4]));
+  // console.log(getExtremeElements([1, 2, 3, 4]));
+}
+
+{
+  function splitMessage(message, delimiter) {
+    let words;
+    words = message.split(delimiter);
+    return words;
+  }
 }
