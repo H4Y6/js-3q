@@ -527,8 +527,20 @@
 }
 
 {
+  /**  ##6, 7, 8    */
+
   const fruits = ["apple", "plum", "pear", "orange"];
 
   fruits[1] = "peach";
   fruits[3] = "banana";
+
+  const fruitsArrayLength = fruits.length;
+
+  const lastElementIndex = fruits.length - 1;
+  const lastElement = fruits[lastElementIndex];
+
+  // console.log(fruitsArrayLength);
+
+  // console.log(lastElementIndex);
+  // console.log(lastElement);
 }
